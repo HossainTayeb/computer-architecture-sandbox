@@ -1,0 +1,17 @@
+        Input
+        Store N
+Loop,   Load Sum
+        Add N
+        Store Sum
+        Load N
+        Subt One
+        Store N
+        Skipcond 800     / skip next if AC > 0
+        Jump Done
+        Jump Loop
+Done,   Load Sum
+        Output
+        Halt
+N,      DEC 0
+Sum,    DEC 0
+One,    DEC 1
